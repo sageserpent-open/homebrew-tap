@@ -1,22 +1,22 @@
-# Generated with JReleaser 1.27.0 at 2026-11-25T14:42:24.30214092Z
+# Generated with JReleaser 1.27.0 at 2026-11-29T20:26:34.844871739Z
 
 class KineticMergeTool < Formula
   desc "Merge a heavily refactored codebase and stay sane."
   homepage "https://github.com/sageserpent-open/kineticMerge"
-  version "1.25.4"
+  version "1.26.0"
   license "MIT"
 
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.25.4/kinetic-merge-tool-1.25.4-linux-x86_64.zip"
-    sha256 "46c1da5a5774ec35894234f3f71cc251250f2ec7cbf017250396213adf7d835e"
+    url "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.26.0/kinetic-merge-tool-1.26.0-linux-x86_64.zip"
+    sha256 "a14c82f44770c9fe300db19863cc071b22ad13f7bd7e322407e09ca38faad2da"
   end
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.25.4/kinetic-merge-tool-1.25.4-osx-aarch_64.zip"
-    sha256 "51c9ddc2b7d2fce86ede076dc8619242fbc0cf14741ac44ce9f4fa0c126221eb"
+    url "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.26.0/kinetic-merge-tool-1.26.0-osx-aarch_64.zip"
+    sha256 "7260f5460218b2ea4021ad406e4cc22acbfca86ecd89f76797ac769419dd6f15"
   end
   if OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.25.4/kinetic-merge-tool-1.25.4-osx-x86_64.zip"
-    sha256 "259733b447c26721d86b23173998567c332ab4bd98c462b7dd52500de8192674"
+    url "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.26.0/kinetic-merge-tool-1.26.0-osx-x86_64.zip"
+    sha256 "39313e41ad37e0a5a0bec6ca9609d69fa39c083ba1839101ad7e7ee707a8a316"
   end
 
 
@@ -38,6 +38,6 @@ class KineticMergeTool < Formula
 
   test do
     output = shell_output("#{bin}/kinetic-merge-tool --version")
-    assert_match "1.25.4", output
+    assert_match "1.26.0", output
   end
 end
