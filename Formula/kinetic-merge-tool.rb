@@ -1,22 +1,22 @@
-# Generated with JReleaser 1.27.0 at 2026-12-25T21:23:25.520043202Z
+# Generated with JReleaser 1.27.0 at 2026-12-26T09:03:15.306687712Z
 
 class KineticMergeTool < Formula
   desc "Merge a heavily refactored codebase and stay sane."
   homepage "https://github.com/sageserpent-open/kineticMerge"
-  version "1.27.1-DIAGRAM-SPIKE-RC1-PREVIEW.diagram.2026-12-25T2038.06cd0d21"
+  version "1.27.1-PREVIEW.diagram.2026-12-26T0827.d5c88ee4"
   license "MIT"
 
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.27.1-DIAGRAM-SPIKE-RC1-PREVIEW.diagram.2026-12-25T2038.06cd0d21/kinetic-merge-tool-1.27.1-DIAGRAM-SPIKE-RC1-PREVIEW.diagram.2026-12-25T2038.06cd0d21-linux-x86_64.zip"
-    sha256 "8f256a873e725d85ffa98ccc46cba16b27fa103c6e472bf57ad53a7d1dcd3f14"
+    url "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.27.1-PREVIEW.diagram.2026-12-26T0827.d5c88ee4/kinetic-merge-tool-1.27.1-PREVIEW.diagram.2026-12-26T0827.d5c88ee4-linux-x86_64.zip"
+    sha256 "c6976c3c1fb161510cb6e381e0b6d39365d6e9bd318f9450de0cbaa019b00f42"
   end
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.27.1-DIAGRAM-SPIKE-RC1-PREVIEW.diagram.2026-12-25T2038.06cd0d21/kinetic-merge-tool-1.27.1-DIAGRAM-SPIKE-RC1-PREVIEW.diagram.2026-12-25T2038.06cd0d21-osx-aarch_64.zip"
-    sha256 "e79762ee3e9e4a3b8c2e61cc6fd300400c95abc4100b42e12a5c344b8b6d8402"
+    url "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.27.1-PREVIEW.diagram.2026-12-26T0827.d5c88ee4/kinetic-merge-tool-1.27.1-PREVIEW.diagram.2026-12-26T0827.d5c88ee4-osx-aarch_64.zip"
+    sha256 "5882befcf270f5bb01d9c9c96cce89181153b9ca0462388bcf71512dacefd407"
   end
   if OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.27.1-DIAGRAM-SPIKE-RC1-PREVIEW.diagram.2026-12-25T2038.06cd0d21/kinetic-merge-tool-1.27.1-DIAGRAM-SPIKE-RC1-PREVIEW.diagram.2026-12-25T2038.06cd0d21-osx-x86_64.zip"
-    sha256 "4337b84c568814421f9ed091689ba24d59a74c414ca668af707893354d1c37d5"
+    url "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.27.1-PREVIEW.diagram.2026-12-26T0827.d5c88ee4/kinetic-merge-tool-1.27.1-PREVIEW.diagram.2026-12-26T0827.d5c88ee4-osx-x86_64.zip"
+    sha256 "b2e8dda00faa02ea057543e1d90e0ecefe7c48990184f5a4e8943401a7f86fc7"
   end
 
 
@@ -38,6 +38,6 @@ class KineticMergeTool < Formula
 
   test do
     output = shell_output("#{bin}/kinetic-merge-tool --version")
-    assert_match "1.27.1-DIAGRAM-SPIKE-RC1-PREVIEW.diagram.2026-12-25T2038.06cd0d21", output
+    assert_match "1.27.1-PREVIEW.diagram.2026-12-26T0827.d5c88ee4", output
   end
 end
