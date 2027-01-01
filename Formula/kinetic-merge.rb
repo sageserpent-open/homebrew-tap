@@ -1,22 +1,22 @@
-# Generated with JReleaser 1.27.0 at 2026-12-26T09:03:15.306687712Z
+# Generated with JReleaser 1.28.0 at 2027-01-01T13:20:13.225413036Z
 
 class KineticMerge < Formula
   desc "Merge a heavily refactored codebase and stay sane."
   homepage "https://github.com/sageserpent-open/kineticMerge"
-  version "1.27.1-PREVIEW.diagram.2026-12-26T0827.d5c88ee4"
+  version "1.28.0"
   license "MIT"
 
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.27.1-PREVIEW.diagram.2026-12-26T0827.d5c88ee4/kinetic-merge-1.27.1-PREVIEW.diagram.2026-12-26T0827.d5c88ee4-linux-x86_64.zip"
-    sha256 "3de0ca8d4bc252f4280fdf4d82f7370476478770e5f8d5b382bcbdff6c35ec21"
+    url "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.28.0/kinetic-merge-1.28.0-linux-x86_64.zip"
+    sha256 "0a906a140303206f6c452d34570f61c0fe043c57d91663216a15dd2787946f1b"
   end
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.27.1-PREVIEW.diagram.2026-12-26T0827.d5c88ee4/kinetic-merge-1.27.1-PREVIEW.diagram.2026-12-26T0827.d5c88ee4-osx-aarch_64.zip"
-    sha256 "1879ac7c87afffee1df514f75854af793cf5aefbed3d5e7335dca4b864a5e0b5"
+    url "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.28.0/kinetic-merge-1.28.0-osx-aarch_64.zip"
+    sha256 "b000f732f30c9a582de6942839c68b080aaafaf13f3e010778fc8277a47b3ac7"
   end
   if OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.27.1-PREVIEW.diagram.2026-12-26T0827.d5c88ee4/kinetic-merge-1.27.1-PREVIEW.diagram.2026-12-26T0827.d5c88ee4-osx-x86_64.zip"
-    sha256 "deeb665fda5a100ae1761c8345d4de0006e8b26ac1d130e0038f3bc73bd9e714"
+    url "https://github.com/sageserpent-open/kineticMerge/releases/download/v1.28.0/kinetic-merge-1.28.0-osx-x86_64.zip"
+    sha256 "05fe08d030c7219f5a4b1da5b31c57323e71239dae7bf38f65944258392d1b8f"
   end
 
 
@@ -38,6 +38,6 @@ class KineticMerge < Formula
 
   test do
     output = shell_output("#{bin}/kinetic-merge --version")
-    assert_match "1.27.1-PREVIEW.diagram.2026-12-26T0827.d5c88ee4", output
+    assert_match "1.28.0", output
   end
 end
